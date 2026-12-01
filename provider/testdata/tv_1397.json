@@ -1,0 +1,58 @@
+{
+  "id": 1397,
+  "name": "The Wire",
+  "original_name": "The Wire",
+  "overview": "Baltimore's drug trade, seen from every side.",
+  "tagline": "",
+  "first_air_date": "2002-06-02",
+  "last_air_date": "2008-03-09",
+  "status": "Ended",
+  "type": "Scripted",
+  "vote_average": 8.6,
+  "vote_count": 2100,
+  "popularity": 90.1,
+  "original_language": "en",
+  "poster_path": "/wire.jpg",
+  "backdrop_path": "/wire-backdrop.jpg",
+  "genres": [],
+  "genre_ids": [
+    18
+  ],
+  "networks": [
+    {
+      "id": 174,
+      "name": "AMC",
+      "logo_path": null,
+      "origin_country": "US"
+    }
+  ],
+  "production_companies": [],
+  "production_countries": [],
+  "origin_country": [
+    "US"
+  ],
+  "number_of_seasons": 5,
+  "number_of_episodes": 60,
+  "seasons": [],
+  "created_by": [],
+  "credits": {
+    "cast": [],
+    "crew": []
+  },
+  "videos": {
+    "results": []
+  },
+  "images": {},
+  "content_ratings": {
+    "results": [
+      {
+        "iso_3166_1": "US",
+        "rating": "TV-MA"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0306414",
+    "tvdb_id": 79126
+  }
+}

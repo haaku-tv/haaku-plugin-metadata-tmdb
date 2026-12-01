@@ -1,0 +1,34 @@
+{
+  "id": 3572,
+  "name": "Season 1",
+  "overview": "High school chemistry teacher Walter White's life is suddenly transformed.",
+  "air_date": "2008-01-20",
+  "season_number": 1,
+  "poster_path": "/season1.jpg",
+  "episodes": [
+    {
+      "id": 62085,
+      "name": "Pilot",
+      "overview": "Walter White, a chemistry teacher, discovers he has cancer.",
+      "air_date": "2008-01-20",
+      "episode_number": 1,
+      "season_number": 1,
+      "runtime": 58,
+      "still_path": "/still1.jpg",
+      "vote_average": 8.4,
+      "vote_count": 140
+    },
+    {
+      "id": 62086,
+      "name": "Cat's in the Bag...",
+      "overview": "Walt and Jesse try to decide what to do with two dead bodies.",
+      "air_date": "2008-01-27",
+      "episode_number": 2,
+      "season_number": 1,
+      "runtime": 48,
+      "still_path": "/still2.jpg",
+      "vote_average": 8.2,
+      "vote_count": 120
+    }
+  ]
+}

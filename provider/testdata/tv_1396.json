@@ -1,0 +1,186 @@
+{
+  "id": 1396,
+  "name": "Breaking Bad",
+  "original_name": "Breaking Bad",
+  "overview": "When Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer, he turns to cooking meth.",
+  "tagline": "All Hail the King.",
+  "first_air_date": "2008-01-20",
+  "last_air_date": "2013-09-29",
+  "status": "Ended",
+  "type": "Scripted",
+  "vote_average": 8.907,
+  "vote_count": 14000,
+  "popularity": 300.512,
+  "original_language": "en",
+  "poster_path": "/ztkUQFLlC19CCMYHW9o1zWhJRNq.jpg",
+  "backdrop_path": "/9faGSFi5jam6pDWGNd0p8JcJgXQ.jpg",
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    }
+  ],
+  "networks": [
+    {
+      "id": 174,
+      "name": "AMC",
+      "logo_path": "/amc.png",
+      "origin_country": "US"
+    }
+  ],
+  "production_companies": [
+    {
+      "id": 2603,
+      "name": "Sony Pictures Television",
+      "logo_path": null,
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    }
+  ],
+  "origin_country": [
+    "US"
+  ],
+  "number_of_seasons": 5,
+  "number_of_episodes": 62,
+  "episode_run_time": [
+    45
+  ],
+  "seasons": [
+    {
+      "id": 3573,
+      "name": "Specials",
+      "overview": "",
+      "air_date": "2009-02-17",
+      "season_number": 0,
+      "episode_count": 9,
+      "poster_path": "/specials.jpg",
+      "vote_average": 7.0
+    },
+    {
+      "id": 3572,
+      "name": "Season 1",
+      "overview": "High school chemistry teacher Walter White's life is suddenly transformed.",
+      "air_date": "2008-01-20",
+      "season_number": 1,
+      "episode_count": 7,
+      "poster_path": "/season1.jpg",
+      "vote_average": 8.3
+    }
+  ],
+  "created_by": [
+    {
+      "id": 66633,
+      "name": "Vince Gilligan",
+      "profile_path": "/vg.jpg"
+    }
+  ],
+  "credits": {
+    "cast": [
+      {
+        "id": 17419,
+        "name": "Bryan Cranston",
+        "character": "Walter White",
+        "order": 0,
+        "profile_path": "/bc.jpg",
+        "gender": 2,
+        "known_for_department": "Acting"
+      },
+      {
+        "id": 84497,
+        "name": "Aaron Paul",
+        "character": "Jesse Pinkman",
+        "order": 1,
+        "profile_path": "/ap.jpg",
+        "gender": 2,
+        "known_for_department": "Acting"
+      }
+    ],
+    "crew": [
+      {
+        "id": 66633,
+        "name": "Vince Gilligan",
+        "job": "Executive Producer",
+        "department": "Production",
+        "profile_path": "/vg.jpg",
+        "gender": 2,
+        "known_for_department": "Writing"
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "id": "62a0d1a2b7f2c1e3d4f5a6b7",
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "key": "HhesaQXLuRY",
+        "name": "Breaking Bad: Official Trailer",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "published_at": "2013-06-10T00:00:00.000Z"
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_639_1": null,
+        "file_path": "/tv-backdrop.jpg",
+        "vote_average": 5.4,
+        "vote_count": 2,
+        "width": 1920
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 2.5,
+        "height": 400,
+        "iso_639_1": "en",
+        "file_path": "/tv-logo.png",
+        "vote_average": 4.9,
+        "vote_count": 1,
+        "width": 1000
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_639_1": "en",
+        "file_path": "/ztkUQFLlC19CCMYHW9o1zWhJRNq.jpg",
+        "vote_average": 5.2,
+        "vote_count": 6,
+        "width": 1000
+      }
+    ]
+  },
+  "content_ratings": {
+    "results": [
+      {
+        "iso_3166_1": "US",
+        "rating": "TV-MA"
+      },
+      {
+        "iso_3166_1": "DE",
+        "rating": "16"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0903747",
+    "tvdb_id": 81189
+  }
+}

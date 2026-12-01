@@ -1,0 +1,27 @@
+{
+  "id": 1396,
+  "results": {
+    "GB": {
+      "link": "https://www.themoviedb.org/tv/1396/watch?locale=GB",
+      "flatrate": [
+        {
+          "provider_id": 41,
+          "provider_name": "Prime Video",
+          "logo_path": "/prime.jpg",
+          "display_priority": 1
+        }
+      ]
+    },
+    "US": {
+      "link": "https://www.themoviedb.org/tv/1396/watch?locale=US",
+      "flatrate": [
+        {
+          "provider_id": 8,
+          "provider_name": "Netflix",
+          "logo_path": "/netflix.jpg",
+          "display_priority": 0
+        }
+      ]
+    }
+  }
+}

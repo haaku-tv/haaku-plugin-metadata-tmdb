@@ -1,0 +1,45 @@
+{
+  "id": 550,
+  "backdrops": [
+    {
+      "aspect_ratio": 1.778,
+      "height": 1080,
+      "iso_639_1": null,
+      "file_path": "/hZkgoQYus5vegHoetLkCJzb17zJ.jpg",
+      "vote_average": 5.6,
+      "vote_count": 3,
+      "width": 1920
+    }
+  ],
+  "logos": [
+    {
+      "aspect_ratio": 3.0,
+      "height": 300,
+      "iso_639_1": "en",
+      "file_path": "/logo.png",
+      "vote_average": 5.0,
+      "vote_count": 1,
+      "width": 900
+    }
+  ],
+  "posters": [
+    {
+      "aspect_ratio": 0.667,
+      "height": 1500,
+      "iso_639_1": "en",
+      "file_path": "/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg",
+      "vote_average": 5.5,
+      "vote_count": 4,
+      "width": 1000
+    },
+    {
+      "aspect_ratio": 0.667,
+      "height": 1500,
+      "iso_639_1": "de",
+      "file_path": "/pB8BM-de.jpg",
+      "vote_average": 5.1,
+      "vote_count": 2,
+      "width": 1000
+    }
+  ]
+}

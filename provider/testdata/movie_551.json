@@ -1,0 +1,38 @@
+{
+  "id": 551,
+  "title": "The Poseidon Adventure",
+  "original_title": "The Poseidon Adventure",
+  "overview": "A passenger ship is capsized by a tidal wave.",
+  "tagline": "",
+  "release_date": "1972-12-13",
+  "runtime": 117,
+  "status": "Released",
+  "popularity": 12.0,
+  "vote_average": 7.0,
+  "vote_count": 300,
+  "imdb_id": "tt0069113",
+  "original_language": "en",
+  "poster_path": "/x.jpg",
+  "backdrop_path": "/y.jpg",
+  "genres": [],
+  "genre_ids": [
+    18
+  ],
+  "production_companies": [],
+  "production_countries": [],
+  "origin_country": [
+    "US"
+  ],
+  "external_ids": {
+    "imdb_id": "tt0069113",
+    "tvdb_id": 0
+  },
+  "credits": {
+    "cast": [],
+    "crew": []
+  },
+  "videos": {
+    "results": []
+  },
+  "images": {}
+}

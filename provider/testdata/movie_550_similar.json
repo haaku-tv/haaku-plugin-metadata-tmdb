@@ -1,0 +1,23 @@
+{
+  "page": 1,
+  "total_pages": 1,
+  "total_results": 1,
+  "results": [
+    {
+      "id": 807,
+      "title": "Se7en",
+      "original_title": "Se7en",
+      "original_language": "en",
+      "release_date": "1995-09-22",
+      "overview": "Two detectives hunt a serial killer.",
+      "popularity": 55.0,
+      "vote_average": 8.4,
+      "vote_count": 20000,
+      "poster_path": "/se7en.jpg",
+      "genre_ids": [
+        80,
+        53
+      ]
+    }
+  ]
+}

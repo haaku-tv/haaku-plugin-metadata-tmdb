@@ -1,0 +1,41 @@
+{
+  "plugin_id": "tmdb",
+  "version": "0.1.0",
+  "provider": "tmdb",
+  "haaku_api_version": "v1",
+  "presentation": {
+    "display_name": "TMDB",
+    "summary": "Titles, artwork, credits and watch providers from The Movie Database.",
+    "description_markdown": "TMDB answers every metadata read haaku makes: search, a title's details, its seasons and episodes, artwork, people, rails and where it can be streamed. It talks to api.themoviedb.org v3 with the owner's API key and returns provider image paths, never CDN URLs, so artwork sizes stay a plugin decision.",
+    "homepage_url": "https://www.themoviedb.org",
+    "source_url": "https://github.com/haaku-tv/haaku-plugin-metadata-tmdb",
+    "license_spdx": "GPL-3.0-only"
+  },
+  "capabilities": [
+    {
+      "type": "metadata_provider.v1",
+      "id": "tmdb",
+      "display_name": "TMDB",
+      "description": "Metadata, credits, seasons and rails from The Movie Database.",
+      "priority": 10
+    },
+    {
+      "type": "image_resolver.v1",
+      "id": "tmdb",
+      "display_name": "TMDB Images",
+      "description": "Turns TMDB image paths into image.tmdb.org URLs at a semantic size.",
+      "priority": 10
+    }
+  ],
+  "global_config_schema": [
+    {
+      "key": "api_key",
+      "label": "TMDB API key",
+      "type": "secret",
+      "required": true,
+      "description": "A TMDB v3 API key or v4 read access token from your account's API settings. It is stored by the host, sent to the plugin in Configure, and never read from the environment."
+    }
+  ],
+  "configuration_check": true,
+  "binary": "haaku-plugin-metadata-tmdb"
+}

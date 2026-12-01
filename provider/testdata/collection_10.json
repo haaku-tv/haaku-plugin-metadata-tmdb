@@ -1,0 +1,41 @@
+{
+  "id": 10,
+  "name": "Star Wars Collection",
+  "overview": "The Skywalker saga.",
+  "poster_path": "/collection.jpg",
+  "backdrop_path": "/collection-backdrop.jpg",
+  "parts": [
+    {
+      "id": 11,
+      "title": "Star Wars",
+      "original_title": "Star Wars",
+      "original_language": "en",
+      "release_date": "1977-05-25",
+      "overview": "Luke Skywalker joins the Rebel Alliance.",
+      "popularity": 90.0,
+      "vote_average": 8.2,
+      "vote_count": 20000,
+      "poster_path": "/sw.jpg",
+      "genre_ids": [
+        12,
+        28
+      ]
+    },
+    {
+      "id": 1891,
+      "title": "The Empire Strikes Back",
+      "original_title": "The Empire Strikes Back",
+      "original_language": "en",
+      "release_date": "1980-05-20",
+      "overview": "The Rebels are routed on Hoth.",
+      "popularity": 80.0,
+      "vote_average": 8.4,
+      "vote_count": 19000,
+      "poster_path": "/esb.jpg",
+      "genre_ids": [
+        12,
+        28
+      ]
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "adult": false,
+  "id": 550,
+  "title": "Fight Club",
+  "original_title": "Fight Club",
+  "overview": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy.",
+  "tagline": "Mischief. Mayhem. Soap.",
+  "release_date": "1999-10-15",
+  "runtime": 139,
+  "status": "Released",
+  "popularity": 61.416,
+  "vote_average": 8.438,
+  "vote_count": 29644,
+  "imdb_id": "tt0137523",
+  "original_language": "en",
+  "poster_path": "/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg",
+  "backdrop_path": "/hZkgoQYus5vegHoetLkCJzb17zJ.jpg",
+  "belongs_to_collection": {
+    "id": 10,
+    "name": "Fight Club Collection",
+    "poster_path": "/x.jpg",
+    "backdrop_path": "/y.jpg"
+  },
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 53,
+      "name": "Thriller"
+    }
+  ],
+  "production_companies": [
+    {
+      "id": 508,
+      "logo_path": "/7Pz.jpg",
+      "name": "Regency Enterprises",
+      "origin_country": "US"
+    },
+    {
+      "id": 711,
+      "logo_path": null,
+      "name": "Fox 2000 Pictures",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States of America"
+    },
+    {
+      "iso_3166_1": "DE",
+      "name": "Germany"
+    }
+  ],
+  "origin_country": [
+    "US"
+  ],
+  "external_ids": {
+    "imdb_id": "tt0137523",
+    "tvdb_id": 0,
+    "wikidata_id": "Q190525"
+  },
+  "credits": {
+    "cast": [
+      {
+        "id": 287,
+        "name": "Brad Pitt",
+        "character": "Tyler Durden",
+        "order": 0,
+        "profile_path": "/cckcYc2v0yh1tc9QjRelptcOBko.jpg",
+        "gender": 2,
+        "known_for_department": "Acting"
+      },
+      {
+        "id": 819,
+        "name": "Edward Norton",
+        "character": "The Narrator",
+        "order": 1,
+        "profile_path": "/8nytsqL59SFJTVYVrN72k6qkGgJ.jpg",
+        "gender": 2,
+        "known_for_department": "Acting"
+      },
+      {
+        "id": 7470,
+        "name": "Helena Bonham Carter",
+        "character": "Marla Singer",
+        "order": 2,
+        "profile_path": "/hjm5.jpg",
+        "gender": 1,
+        "known_for_department": "Acting"
+      }
+    ],
+    "crew": [
+      {
+        "id": 7467,
+        "name": "David Fincher",
+        "job": "Director",
+        "department": "Directing",
+        "profile_path": "/A1.jpg",
+        "gender": 2,
+        "known_for_department": "Directing"
+      },
+      {
+        "id": 7468,
+        "name": "Jim Uhls",
+        "job": "Screenplay",
+        "department": "Writing",
+        "profile_path": null,
+        "gender": 2,
+        "known_for_department": "Writing"
+      },
+      {
+        "id": 7469,
+        "name": "Jeff Cronenweth",
+        "job": "Director of Photography",
+        "department": "Camera",
+        "profile_path": null,
+        "gender": 2,
+        "known_for_department": "Camera"
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "id": "5c8f5a9d0e0a26726f001234",
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "key": "BdJKm16Co6M",
+        "name": "Fight Club (1999) Trailer",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": true,
+        "published_at": "2018-04-24T15:00:00.000Z"
+      },
+      {
+        "id": "5c8f5a9d0e0a26726f005678",
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "key": "qtRKdVHc-cE",
+        "name": "Fight Club Teaser",
+        "site": "YouTube",
+        "size": 720,
+        "type": "Teaser",
+        "official": false,
+        "published_at": "2016-05-01T00:00:00.000Z"
+      },
+      {
+        "id": "5c8f5a9d0e0a26726f009abc",
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "key": "vimeo42",
+        "name": "Vimeo featurette",
+        "site": "Vimeo",
+        "size": 480,
+        "type": "Featurette",
+        "official": false,
+        "published_at": ""
+      }
+    ]
+  },
+  "images": {
+    "backdrops": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_639_1": null,
+        "file_path": "/hZkgoQYus5vegHoetLkCJzb17zJ.jpg",
+        "vote_average": 5.6,
+        "vote_count": 3,
+        "width": 1920
+      }
+    ],
+    "logos": [
+      {
+        "aspect_ratio": 3.0,
+        "height": 300,
+        "iso_639_1": "en",
+        "file_path": "/logo.png",
+        "vote_average": 5.0,
+        "vote_count": 1,
+        "width": 900
+      }
+    ],
+    "posters": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_639_1": "en",
+        "file_path": "/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg",
+        "vote_average": 5.5,
+        "vote_count": 4,
+        "width": 1000
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "",
+            "type": 1,
+            "release_date": "1999-09-10T00:00:00.000Z"
+          },
+          {
+            "certification": "R",
+            "type": 3,
+            "release_date": "1999-10-15T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": "16",
+            "type": 3,
+            "release_date": "1999-11-11T00:00:00.000Z"
+          }
+        ]
+      }
+    ]
+  }
+}

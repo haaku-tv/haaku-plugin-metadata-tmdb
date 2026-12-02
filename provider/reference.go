@@ -59,6 +59,10 @@ func (s *Server) GetReference(ctx context.Context, req *pluginv1.GetReferenceReq
 		}
 		return out, nil
 
+	case "watch_providers":
+		// The catalogue a watch-now page lists: see watchProviderReference.
+		return s.watchProviderReference(ctx, c, req)
+
 	case "countries":
 		var body []struct {
 			Code string `json:"iso_3166_1"`

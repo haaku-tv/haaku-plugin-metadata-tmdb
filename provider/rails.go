@@ -86,6 +86,11 @@ func (s *Server) GetList(ctx context.Context, req *pluginv1.GetListRequest) (*pl
 		}
 		return s.movieList(ctx, c, "/discover/movie", query)
 
+	case "credits":
+		// The works one person is credited on. It is a rail because the host
+		// asks for it by kind; see creditsList.
+		return s.creditsList(ctx, c, req)
+
 	case "collection":
 		id, ok, err := s.resolveID(ctx, c, req.GetProviderId(), pluginkitIDs(req.GetProviderIds()), false)
 		if err != nil {

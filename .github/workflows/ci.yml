@@ -1,0 +1,44 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  plugin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - name: gofmt
+        run: test -z "$(gofmt -l .)"
+      - run: go build ./...
+      - run: go vet ./...
+      - run: go test ./... -count=1
+
+  manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      # The host reads this before it runs anything: a manifest that does not
+      # parse, or one that advertises no capability, is a plugin that never loads.
+      - name: the manifest is what the host will read
+        run: |
+          go run . manifest > /tmp/manifest.json
+          python3 - <<'PY'
+          import json
+          m = json.load(open("/tmp/manifest.json"))
+          assert m["plugin_id"] == "tmdb", m
+          caps = {c["type"] for c in m["capabilities"]}
+          assert "metadata_provider.v1" in caps, caps
+          assert "image_resolver.v1" in caps, caps
+          fields = {f["key"] for f in m["global_config_schema"]}
+          assert "api_key" in fields, fields
+          print("manifest ok:", sorted(caps), sorted(fields))
+          PY

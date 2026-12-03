@@ -15,8 +15,8 @@ import (
 	"os"
 	"strings"
 
-	pluginv1 "github.com/haaku-tv/haaku-plugin-contract/plugin/v1"
-	"github.com/haaku-tv/haaku-plugin-contract/pluginkit"
+	pluginv1 "github.com/haaku-tv/haaku-plugin-sdk/plugin/v1"
+	"github.com/haaku-tv/haaku-plugin-sdk/pluginkit"
 
 	"github.com/haaku-tv/haaku-plugin-metadata-tmdb/provider"
 )

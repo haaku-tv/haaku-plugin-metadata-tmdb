@@ -7,7 +7,7 @@ import (
 	"strconv"
 	"strings"
 
-	pluginv1 "github.com/haaku-tv/haaku-plugin-contract/plugin/v1"
+	pluginv1 "github.com/haaku-tv/haaku-plugin-sdk/plugin/v1"
 )
 
 // Cast and crew caps. A blockbuster's crew list is thousands of rows and every

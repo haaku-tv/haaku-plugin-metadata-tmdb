@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	pluginv1 "github.com/haaku-tv/haaku-plugin-contract/plugin/v1"
+	pluginv1 "github.com/haaku-tv/haaku-plugin-sdk/plugin/v1"
 )
 
 func TestGetImagesMovieHonoursKinds(t *testing.T) {

@@ -5,7 +5,7 @@ import (
 	"net/url"
 	"strconv"
 
-	pluginv1 "github.com/haaku-tv/haaku-plugin-contract/plugin/v1"
+	pluginv1 "github.com/haaku-tv/haaku-plugin-sdk/plugin/v1"
 )
 
 // GetSeasons answers a series' season list. TMDB attaches every season summary

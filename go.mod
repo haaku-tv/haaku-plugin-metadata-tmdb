@@ -3,7 +3,7 @@ module github.com/haaku-tv/haaku-plugin-metadata-tmdb
 go 1.26.0
 
 require (
-	github.com/haaku-tv/haaku-plugin-contract v0.0.0-20261203181407-937494c2f8cf
+	github.com/haaku-tv/haaku-plugin-sdk v0.0.0-20261203183112-54fa04875526
 	google.golang.org/grpc v1.83.2
 	google.golang.org/protobuf v1.36.11
 )

@@ -20,8 +20,8 @@ import (
 	"strings"
 	"sync"
 
-	pluginv1 "github.com/haaku-tv/haaku-plugin-contract/plugin/v1"
-	"github.com/haaku-tv/haaku-plugin-contract/pluginkit"
+	pluginv1 "github.com/haaku-tv/haaku-plugin-sdk/plugin/v1"
+	"github.com/haaku-tv/haaku-plugin-sdk/pluginkit"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 )

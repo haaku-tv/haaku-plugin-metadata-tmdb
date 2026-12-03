@@ -9,7 +9,7 @@ import (
 	"strconv"
 	"strings"
 
-	pluginv1 "github.com/haaku-tv/haaku-plugin-contract/plugin/v1"
+	pluginv1 "github.com/haaku-tv/haaku-plugin-sdk/plugin/v1"
 	"google.golang.org/protobuf/types/known/structpb"
 )
 

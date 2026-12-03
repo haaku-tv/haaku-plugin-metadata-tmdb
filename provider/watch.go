@@ -7,7 +7,7 @@ import (
 	"strconv"
 	"strings"
 
-	pluginv1 "github.com/haaku-tv/haaku/contracts/plugin/v1"
+	pluginv1 "github.com/haaku-tv/haaku-plugin-contract/plugin/v1"
 )
 
 // GetWatchProviders answers where a work can be streamed, rented or bought.

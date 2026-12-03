@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	pluginv1 "github.com/haaku-tv/haaku/contracts/plugin/v1"
-	"github.com/haaku-tv/haaku/contracts/pluginkit"
+	pluginv1 "github.com/haaku-tv/haaku-plugin-contract/plugin/v1"
+	"github.com/haaku-tv/haaku-plugin-contract/pluginkit"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 )

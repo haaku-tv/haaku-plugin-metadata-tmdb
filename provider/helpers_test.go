@@ -10,7 +10,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/haaku-tv/haaku/contracts/pluginkit"
+	"github.com/haaku-tv/haaku-plugin-contract/pluginkit"
 	"google.golang.org/protobuf/types/known/structpb"
 )
 

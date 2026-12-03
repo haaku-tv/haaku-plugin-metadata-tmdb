@@ -7,7 +7,7 @@ import (
 	"strconv"
 	"strings"
 
-	pluginv1 "github.com/haaku-tv/haaku/contracts/plugin/v1"
+	pluginv1 "github.com/haaku-tv/haaku-plugin-contract/plugin/v1"
 )
 
 // watchProviderReference answers the "watch_providers" reference kind: the

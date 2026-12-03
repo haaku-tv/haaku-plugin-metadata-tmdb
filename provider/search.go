@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"strings"
 
-	pluginv1 "github.com/haaku-tv/haaku/contracts/plugin/v1"
+	pluginv1 "github.com/haaku-tv/haaku-plugin-contract/plugin/v1"
 )
 
 // Search answers title candidates. An id the caller already holds (tmdb, imdb
